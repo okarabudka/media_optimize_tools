@@ -19,7 +19,7 @@ ENTRYPOINT ["mot"]
 CMD ["--help"]
 
 # Test image: the runtime image plus bats-core from its official image and a HEIC encoder for fixtures.
-FROM bats/bats:1.12.0 AS bats
+FROM bats/bats:1.14.0 AS bats
 
 FROM runtime AS test
 
